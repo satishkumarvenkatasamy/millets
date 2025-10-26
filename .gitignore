@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.env
+.venv/
+*.sqlite3
+siruthaniyam.duckdb
+
+# FastAPI
+uvicorn.log
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.turbo/
+frontend/.swc/
+frontend/package-lock.json
+frontend/npm-debug.log*
+frontend/yarn.lock
+frontend/pnpm-lock.yaml
+frontend/.eslintcache
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+millets.log

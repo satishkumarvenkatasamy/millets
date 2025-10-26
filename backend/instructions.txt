@@ -1,0 +1,6 @@
+Steps to run this application
+
+  1. cd millets/backend
+  2. (optional but recommended) python3 -m venv .venv && source .venv/bin/activate
+  3. pip install -r requirements.txt
+  4. uvicorn main:app --reload --host 0.0.0.0 --port 8080
